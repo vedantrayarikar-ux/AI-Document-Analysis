@@ -1,0 +1,902 @@
+{
+  "profile": {
+    "fullName": "Workspace Analyst",
+    "email": "analyst@documind.ai",
+    "writingFont": "serif",
+    "writingWidth": "comfortable",
+    "writingTheme": "dark"
+  },
+  "documents": [
+    {
+      "id": "doc-finops-q3",
+      "title": "Q3 Cloud Infrastructure & FinOps Review",
+      "filename": "Q3_Cloud_Infrastructure_FinOps_Review.pdf",
+      "fileType": "pdf",
+      "fileSize": 428400,
+      "createdAt": "2026-11-14T12:06:54.571Z",
+      "updatedAt": "2026-11-14T12:06:54.571Z",
+      "status": "ready",
+      "pipelineStage": 3,
+      "extractedText": "Executive FinOps & Cloud Infrastructure Review — Q3 Operational Summary\n\nCloud infrastructure spend across North America and European production clusters reached $418,200 in Q3, representing an 11.4% efficiency improvement against the projected $472,000 baseline. Led by Priya Nair and Marcus Vance in Seattle and Dublin, the platform engineering team migrated 64% of stateless batch inference workloads to spot-backed compute pools and introduced automated idle-volume reclamation.\n\nDatabase storage costs declined by $34,500 after consolidating cold analytical snapshots into tiered object archives with 90-day lifecycle policies. However, cross-region egress charges rose 18% during August due to uncached telemetry replication between Frankfurt and Virginia availability zones.\n\nKey milestones scheduled for Q4 include completing Kubernetes autoscaler tuning by November 15, finalizing committed-use reservations with CloudScale Systems by December 1, and reducing p99 API gateway latency below 140 milliseconds across all tenant workspaces.",
+      "sections": [
+        {
+          "page": 1,
+          "text": "Executive FinOps & Cloud Infrastructure Review — Q3 Operational Summary\n\nCloud infrastructure spend across North America and European production clusters reached $418,200 in Q3, representing an 11.4% efficiency improvement against the projected $472,000 baseline. Led by Priya Nair and Marcus Vance in Seattle and Dublin, the platform engineering team migrated 64% of stateless batch inference workloads to spot-backed compute pools and introduced automated idle-volume reclamation.\n\nDatabase storage costs declined by $34,500 after consolidating cold analytical snapshots into tiered object archives with 90-day lifecycle policies. However, cross-region egress charges rose 18% during August due to uncached telemetry replication between Frankfurt and Virginia availability zones.\n\nKey milestones scheduled for Q4 include completing Kubernetes autoscaler tuning by November 15, finalizing committed-use reservations with CloudScale Systems by December 1, and reducing p99 API gateway latency below 140 milliseconds across all tenant workspaces."
+        }
+      ],
+      "pageCount": 1,
+      "summary": {
+        "executive": "Q3 cloud infrastructure spend totaled $418,200, achieving an 11.4% savings against the $472,000 baseline via spot compute migration and idle-volume cleanup, while cross-region egress rose 18%.",
+        "detailed": "Platform engineering led by Priya Nair and Marcus Vance reduced compute and database archive costs across North America and Europe. Uncached telemetry replication between Frankfurt and Virginia drove a temporary egress spike, prompting Q4 priorities around autoscaler tuning, CloudScale reservations, and sub-140ms gateway latency.",
+        "keyPoints": [
+          "Total Q3 cloud spend was $418,200 vs. $472,000 baseline (11.4% reduction).",
+          "64% of stateless batch inference workloads moved to spot-backed compute.",
+          "Database archive tiering saved $34,500; August egress rose 18%.",
+          "Q4 milestones target November 15 autoscaler tuning and December 1 reservations."
+        ],
+        "keyFindings": [
+          "Spot compute and storage lifecycle policies delivered the largest cost gains.",
+          "Uncached cross-region telemetry replication represents the primary avoidable cost leak."
+        ]
+      },
+      "keywords": [
+        {
+          "term": "cloud",
+          "count": 2,
+          "weight": 1
+        },
+        {
+          "term": "infrastructure",
+          "count": 2,
+          "weight": 1
+        },
+        {
+          "term": "executive",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "finops",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "review",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "operational",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "summary",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "spend",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "north",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "america",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "european",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "production",
+          "count": 1,
+          "weight": 0.5
+        }
+      ],
+      "topics": [
+        "Cloud FinOps",
+        "Cost Optimization",
+        "Kubernetes Autoscaling",
+        "Egress Telemetry"
+      ],
+      "category": "Financial",
+      "categoryConfidence": 0.94,
+      "sentiment": {
+        "positive": 58,
+        "neutral": 30,
+        "negative": 12,
+        "overall": "Positive"
+      },
+      "entities": {
+        "people": [
+          "Priya Nair",
+          "Marcus Vance"
+        ],
+        "organizations": [
+          "CloudScale Systems"
+        ],
+        "locations": [
+          "North America",
+          "Seattle",
+          "Dublin",
+          "Frankfurt",
+          "Virginia"
+        ],
+        "dates": [
+          "Q3",
+          "August",
+          "November 15",
+          "December 1",
+          "Q4"
+        ],
+        "amounts": [
+          "$418,200",
+          "$472,000",
+          "$34,500",
+          "11.4%",
+          "18%"
+        ]
+      },
+      "keyInfo": [
+        {
+          "label": "Actual Q3 Spend",
+          "value": "$418,200 (11.4% under baseline)",
+          "type": "amount"
+        },
+        {
+          "label": "Autoscaler Tuning Deadline",
+          "value": "November 15",
+          "type": "deadline"
+        },
+        {
+          "label": "CloudScale Reservation Cutoff",
+          "value": "December 1",
+          "type": "deadline"
+        },
+        {
+          "label": "Engineering Leads",
+          "value": "Priya Nair, Marcus Vance",
+          "type": "person"
+        }
+      ],
+      "readability": {
+        "fleschEase": 15,
+        "gradeLabel": "Dense / Specialist",
+        "wordCount": 140,
+        "charCount": 1045,
+        "sentenceCount": 6,
+        "paragraphCount": 4,
+        "avgSentenceLength": 23.3,
+        "readingTimeMinutes": 1
+      },
+      "intelligenceScore": {
+        "total": 61,
+        "readability": 8,
+        "structure": 15,
+        "density": 23,
+        "length": 15
+      },
+      "fingerprint": {
+        "complexity": 68,
+        "objectivity": 84,
+        "density": 82,
+        "structure": 78,
+        "actionability": 86,
+        "clarity": 79
+      }
+    },
+    {
+      "id": "doc-msa-legal",
+      "title": "Enterprise SaaS Master Services Agreement",
+      "filename": "Enterprise_MSA_Meridian_2026.docx",
+      "fileType": "docx",
+      "fileSize": 312900,
+      "createdAt": "2026-11-16T12:06:54.573Z",
+      "updatedAt": "2026-11-16T12:06:54.573Z",
+      "status": "ready",
+      "pipelineStage": 3,
+      "extractedText": "Master Services Agreement — Enterprise Document Intelligence Licensing\n\nThis Master Services Agreement is entered into as of October 1, 2026, between Meridian Legal Holdings LLC (\"Client\"), located in Chicago, Illinois, and Documind Technologies Inc. (\"Provider\"), headquartered in San Francisco, California.\n\n1. Scope of Services & Data Privacy. Provider grants Client a non-exclusive, enterprise-wide license to process up to 250,000 pages annually through its private extraction and language analysis pipeline. All uploaded PDF, DOCX, and TXT files remain strictly segregated inside Client's encrypted tenant storage. Provider shall never use Client documents for external model training.\n\n2. Fees and Payment Terms. Client shall pay an annual platform fee of $84,000, invoiced net 30 days from the effective date. Late balances accrue interest at 1.25% per month. Additional volume tiers are billed at $0.04 per page upon written authorization from Elena Rostova, VP of Procurement.\n\n3. Service Levels & Termination. Provider guarantees 99.95% monthly uptime excluding scheduled Sunday maintenance windows between 02:00 and 04:00 UTC. Either party may terminate for material breach following a 30-day written cure period.",
+      "sections": [
+        {
+          "page": 1,
+          "text": "Master Services Agreement — Enterprise Document Intelligence Licensing\n\nThis Master Services Agreement is entered into as of October 1, 2026, between Meridian Legal Holdings LLC (\"Client\"), located in Chicago, Illinois, and Documind Technologies Inc. (\"Provider\"), headquartered in San Francisco, California.\n\n1. Scope of Services & Data Privacy. Provider grants Client a non-exclusive, enterprise-wide license to process up to 250,000 pages annually through its private extraction and language analysis pipeline. All uploaded PDF, DOCX, and TXT files remain strictly segregated inside Client's encrypted tenant storage. Provider shall never use Client documents for external model training.\n\n2. Fees and Payment Terms. Client shall pay an annual platform fee of $84,000, invoiced net 30 days from the effective date. Late balances accrue interest at 1.25% per month. Additional volume tiers are billed at $0.04 per page upon written authorization from Elena Rostova, VP of Procurement.\n\n3. Service Levels & Termination. Provider guarantees 99.95% monthly uptime excluding scheduled Sunday maintenance windows between 02:00 and 04:00 UTC. Either party may terminate for material breach following a 30-day written cure period."
+        }
+      ],
+      "pageCount": 1,
+      "summary": {
+        "executive": "Master Services Agreement between Meridian Legal Holdings LLC and Documind Technologies Inc. covering 250,000 annual pages at $84,000/year with 99.95% uptime SLA and strict tenant isolation.",
+        "detailed": "Effective October 1, 2026, the agreement specifies private encrypted storage, zero external model training on client files, net-30 payment terms with 1.25% monthly late interest, $0.04 overage pricing, and a 30-day cure period prior to termination.",
+        "keyPoints": [
+          "Annual license covers 250,000 pages for $84,000 billed net 30.",
+          "Client files remain isolated and are never used for external model training.",
+          "Overage billed at $0.04/page with approval from Elena Rostova.",
+          "99.95% monthly uptime guarantee with Sunday 02:00–04:00 UTC maintenance."
+        ],
+        "keyFindings": [
+          "Strong data-privacy guarantees prohibit external model training on uploaded documents.",
+          "Written authorization is required before any per-page overage billing applies."
+        ]
+      },
+      "keywords": [
+        {
+          "term": "client",
+          "count": 5,
+          "weight": 1
+        },
+        {
+          "term": "provider",
+          "count": 4,
+          "weight": 0.8
+        },
+        {
+          "term": "services",
+          "count": 3,
+          "weight": 0.6
+        },
+        {
+          "term": "master",
+          "count": 2,
+          "weight": 0.4
+        },
+        {
+          "term": "agreement",
+          "count": 2,
+          "weight": 0.4
+        },
+        {
+          "term": "written",
+          "count": 2,
+          "weight": 0.4
+        },
+        {
+          "term": "enterprise",
+          "count": 1,
+          "weight": 0.2
+        },
+        {
+          "term": "intelligence",
+          "count": 1,
+          "weight": 0.2
+        },
+        {
+          "term": "licensing",
+          "count": 1,
+          "weight": 0.2
+        },
+        {
+          "term": "entered",
+          "count": 1,
+          "weight": 0.2
+        },
+        {
+          "term": "october",
+          "count": 1,
+          "weight": 0.2
+        },
+        {
+          "term": "meridian",
+          "count": 1,
+          "weight": 0.2
+        }
+      ],
+      "topics": [
+        "Master Services Agreement",
+        "Data Privacy",
+        "SLA Terms",
+        "Enterprise Licensing"
+      ],
+      "category": "Legal",
+      "categoryConfidence": 0.97,
+      "sentiment": {
+        "positive": 18,
+        "neutral": 76,
+        "negative": 6,
+        "overall": "Neutral"
+      },
+      "entities": {
+        "people": [
+          "Elena Rostova"
+        ],
+        "organizations": [
+          "Meridian Legal Holdings LLC",
+          "Documind Technologies Inc."
+        ],
+        "locations": [
+          "Chicago, Illinois",
+          "San Francisco, California"
+        ],
+        "dates": [
+          "October 1, 2026",
+          "30 days",
+          "Sunday 02:00–04:00 UTC"
+        ],
+        "amounts": [
+          "$84,000",
+          "$0.04",
+          "1.25%",
+          "99.95%",
+          "250,000 pages"
+        ]
+      },
+      "keyInfo": [
+        {
+          "label": "Annual Contract Value",
+          "value": "$84,000 (Net 30)",
+          "type": "amount"
+        },
+        {
+          "label": "Effective Date",
+          "value": "October 1, 2026",
+          "type": "date"
+        },
+        {
+          "label": "Overage Rate",
+          "value": "$0.04 per page",
+          "type": "amount"
+        },
+        {
+          "label": "Procurement Approver",
+          "value": "Elena Rostova",
+          "type": "person"
+        }
+      ],
+      "readability": {
+        "fleschEase": 52,
+        "gradeLabel": "Professional",
+        "wordCount": 179,
+        "charCount": 1225,
+        "sentenceCount": 17,
+        "paragraphCount": 5,
+        "avgSentenceLength": 10.5,
+        "readingTimeMinutes": 1
+      },
+      "intelligenceScore": {
+        "total": 71,
+        "readability": 16,
+        "structure": 16,
+        "density": 23,
+        "length": 16
+      },
+      "fingerprint": {
+        "complexity": 76,
+        "objectivity": 94,
+        "density": 84,
+        "structure": 90,
+        "actionability": 72,
+        "clarity": 74
+      }
+    },
+    {
+      "id": "doc-rag-research",
+      "title": "Hybrid Neural Retrieval & Grounded Q&A",
+      "filename": "Hybrid_Neural_Retrieval_Benchmarks.pdf",
+      "fileType": "pdf",
+      "fileSize": 692100,
+      "createdAt": "2026-11-17T12:06:54.573Z",
+      "updatedAt": "2026-11-17T12:06:54.573Z",
+      "status": "ready",
+      "pipelineStage": 3,
+      "extractedText": "Hybrid Neural Retrieval & Grounded Question Answering Architecture\n\nModern document assistants fail when language models hallucinate citations or blend parametric memory with private user files. In this technical paper, Dr. Kenji Takahashi and Hannah Lindqvist evaluate a two-stage hybrid retrieval pipeline combining lexical BM25 scoring with dense semantic passage vectors across 1,400 enterprise reports.\n\nOur evaluation demonstrates that chunking documents along natural paragraph boundaries—preserving page indices between 320 and 450 tokens—improves citation precision from 68.4% to 93.7% compared with fixed-character sliding windows. Furthermore, enforcing strict abstention prompts reduces unsupported assertions by 89% when target evidence is absent from retrieved passages.\n\nLatency benchmarks conducted on Berlin and Tokyo clusters show median retrieval overhead of 42 milliseconds and end-to-end grounded answer generation in 1.15 seconds.",
+      "sections": [
+        {
+          "page": 1,
+          "text": "Hybrid Neural Retrieval & Grounded Question Answering Architecture\n\nModern document assistants fail when language models hallucinate citations or blend parametric memory with private user files. In this technical paper, Dr. Kenji Takahashi and Hannah Lindqvist evaluate a two-stage hybrid retrieval pipeline combining lexical BM25 scoring with dense semantic passage vectors across 1,400 enterprise reports.\n\nOur evaluation demonstrates that chunking documents along natural paragraph boundaries—preserving page indices between 320 and 450 tokens—improves citation precision from 68.4% to 93.7% compared with fixed-character sliding windows. Furthermore, enforcing strict abstention prompts reduces unsupported assertions by 89% when target evidence is absent from retrieved passages.\n\nLatency benchmarks conducted on Berlin and Tokyo clusters show median retrieval overhead of 42 milliseconds and end-to-end grounded answer generation in 1.15 seconds."
+        }
+      ],
+      "pageCount": 1,
+      "summary": {
+        "executive": "Empirical study across 1,400 enterprise reports showing paragraph-aligned chunking (320–450 tokens) plus strict abstention prompts lifts citation precision to 93.7% and cuts unsupported assertions by 89%.",
+        "detailed": "Authored by Dr. Kenji Takahashi and Hannah Lindqvist, the paper benchmarks hybrid BM25 + semantic retrieval across Berlin and Tokyo clusters, recording 42ms retrieval overhead and 1.15s end-to-end grounded response times.",
+        "keyPoints": [
+          "Evaluated 1,400 enterprise reports using hybrid lexical + semantic retrieval.",
+          "Paragraph-aligned chunking raised citation precision from 68.4% to 93.7%.",
+          "Strict abstention instructions lowered unsupported claims by 89%.",
+          "Median retrieval latency measured 42ms; full generation averaged 1.15s."
+        ],
+        "keyFindings": [
+          "Respecting paragraph boundaries outperforms fixed sliding-window chunking for page citations.",
+          "Explicit abstention rules prevent parametric hallucination when evidence is absent."
+        ]
+      },
+      "keywords": [
+        {
+          "term": "retrieval",
+          "count": 3,
+          "weight": 1
+        },
+        {
+          "term": "hybrid",
+          "count": 2,
+          "weight": 0.67
+        },
+        {
+          "term": "grounded",
+          "count": 2,
+          "weight": 0.67
+        },
+        {
+          "term": "neural",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "question",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "answering",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "architecture",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "modern",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "assistants",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "fail",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "language",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "models",
+          "count": 1,
+          "weight": 0.33
+        }
+      ],
+      "topics": [
+        "RAG Architecture",
+        "Grounded Citations",
+        "Chunking Strategy",
+        "Latency Benchmarks"
+      ],
+      "category": "Research",
+      "categoryConfidence": 0.92,
+      "sentiment": {
+        "positive": 48,
+        "neutral": 47,
+        "negative": 5,
+        "overall": "Positive"
+      },
+      "entities": {
+        "people": [
+          "Dr. Kenji Takahashi",
+          "Hannah Lindqvist"
+        ],
+        "organizations": [],
+        "locations": [
+          "Berlin",
+          "Tokyo"
+        ],
+        "dates": [],
+        "amounts": [
+          "93.7%",
+          "68.4%",
+          "89%",
+          "42ms",
+          "1.15s",
+          "1,400 reports"
+        ]
+      },
+      "keyInfo": [
+        {
+          "label": "Citation Precision Gain",
+          "value": "68.4% → 93.7%",
+          "type": "action"
+        },
+        {
+          "label": "Hallucination Reduction",
+          "value": "89% via strict abstention",
+          "type": "action"
+        },
+        {
+          "label": "Researchers",
+          "value": "Dr. Kenji Takahashi, Hannah Lindqvist",
+          "type": "person"
+        }
+      ],
+      "readability": {
+        "fleschEase": 26,
+        "gradeLabel": "Dense / Specialist",
+        "wordCount": 128,
+        "charCount": 952,
+        "sentenceCount": 7,
+        "paragraphCount": 4,
+        "avgSentenceLength": 18.3,
+        "readingTimeMinutes": 1
+      },
+      "intelligenceScore": {
+        "total": 63,
+        "readability": 11,
+        "structure": 15,
+        "density": 22,
+        "length": 15
+      },
+      "fingerprint": {
+        "complexity": 74,
+        "objectivity": 91,
+        "density": 85,
+        "structure": 82,
+        "actionability": 76,
+        "clarity": 80
+      }
+    },
+    {
+      "id": "doc-flow-playbook",
+      "title": "Product Launch Playbook — Flow Studio",
+      "filename": "Flow_Studio_Launch_Playbook.txt",
+      "fileType": "txt",
+      "fileSize": 28400,
+      "createdAt": "2026-11-18T12:06:54.574Z",
+      "updatedAt": "2026-11-18T12:06:54.574Z",
+      "status": "ready",
+      "pipelineStage": 3,
+      "extractedText": "Product Launch Playbook — Distraction-Free Writing Studio & Flow Sync\n\nWhy do writers abandon complex knowledge tools? Because cognitive friction kills momentum before a messy thought becomes a clear argument. This playbook outlines our Q4 release of Flow Studio, a calm, distraction-free writing canvas integrated directly with automated document intelligence.\n\nDesign Principles:\nFirst, eliminate toolbar clutter during active drafting. Typography should breathe with generous margins, optional serif prose rendering, and unobtrusive word-count telemetry. Second, let writers dump unstructured ideas first and invoke structural synthesis only when ready. Third, bridge drafting with analysis: a single click sends any finished memo into keyword extraction, readability scoring, and executive summarization.\n\nLaunch Schedule:\nBeta cohort onboarding opens November 24 with 120 editorial teams in London and Toronto. General availability targets December 12 following accessibility verification and keyboard-shortcut audits led by Jordan Patel.",
+      "sections": [
+        {
+          "page": 1,
+          "text": "Product Launch Playbook — Distraction-Free Writing Studio & Flow Sync\n\nWhy do writers abandon complex knowledge tools? Because cognitive friction kills momentum before a messy thought becomes a clear argument. This playbook outlines our Q4 release of Flow Studio, a calm, distraction-free writing canvas integrated directly with automated document intelligence.\n\nDesign Principles:\nFirst, eliminate toolbar clutter during active drafting. Typography should breathe with generous margins, optional serif prose rendering, and unobtrusive word-count telemetry. Second, let writers dump unstructured ideas first and invoke structural synthesis only when ready. Third, bridge drafting with analysis: a single click sends any finished memo into keyword extraction, readability scoring, and executive summarization.\n\nLaunch Schedule:\nBeta cohort onboarding opens November 24 with 120 editorial teams in London and Toronto. General availability targets December 12 following accessibility verification and keyboard-shortcut audits led by Jordan Patel."
+        }
+      ],
+      "pageCount": 1,
+      "summary": {
+        "executive": "Launch plan for Flow Studio, a distraction-free writing canvas connected directly to Documind AI analysis, targeting November 24 beta with 120 teams and December 12 general availability.",
+        "detailed": "Led by Jordan Patel across London and Toronto cohorts, the playbook emphasizes zero-clutter drafting, optional serif prose typography, late-stage AI synthesis, and one-click transition from rough notes to analyzed workspace documents.",
+        "keyPoints": [
+          "Eliminates toolbar clutter during active drafting to lower cognitive friction.",
+          "Bridges freeform writing directly to keyword, readability, and summary analysis.",
+          "Beta cohort of 120 editorial teams opens November 24.",
+          "General availability scheduled for December 12 after accessibility audits."
+        ],
+        "keyFindings": [
+          "Separating the drafting phase from structural analysis improves writer flow."
+        ]
+      },
+      "keywords": [
+        {
+          "term": "launch",
+          "count": 2,
+          "weight": 1
+        },
+        {
+          "term": "playbook",
+          "count": 2,
+          "weight": 1
+        },
+        {
+          "term": "distraction-free",
+          "count": 2,
+          "weight": 1
+        },
+        {
+          "term": "writing",
+          "count": 2,
+          "weight": 1
+        },
+        {
+          "term": "studio",
+          "count": 2,
+          "weight": 1
+        },
+        {
+          "term": "flow",
+          "count": 2,
+          "weight": 1
+        },
+        {
+          "term": "writers",
+          "count": 2,
+          "weight": 1
+        },
+        {
+          "term": "drafting",
+          "count": 2,
+          "weight": 1
+        },
+        {
+          "term": "product",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "sync",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "why",
+          "count": 1,
+          "weight": 0.5
+        },
+        {
+          "term": "abandon",
+          "count": 1,
+          "weight": 0.5
+        }
+      ],
+      "topics": [
+        "Product Launch",
+        "Distraction-Free Writing",
+        "UX Principles",
+        "Editorial Workflow"
+      ],
+      "category": "Business",
+      "categoryConfidence": 0.89,
+      "sentiment": {
+        "positive": 66,
+        "neutral": 28,
+        "negative": 6,
+        "overall": "Positive"
+      },
+      "entities": {
+        "people": [
+          "Jordan Patel"
+        ],
+        "organizations": [],
+        "locations": [
+          "London",
+          "Toronto"
+        ],
+        "dates": [
+          "November 24",
+          "December 12",
+          "Q4"
+        ],
+        "amounts": [
+          "120 editorial teams"
+        ]
+      },
+      "keyInfo": [
+        {
+          "label": "Beta Launch",
+          "value": "November 24 (120 editorial teams)",
+          "type": "deadline"
+        },
+        {
+          "label": "General Availability",
+          "value": "December 12",
+          "type": "deadline"
+        },
+        {
+          "label": "Audit Lead",
+          "value": "Jordan Patel",
+          "type": "person"
+        }
+      ],
+      "readability": {
+        "fleschEase": 18,
+        "gradeLabel": "Dense / Specialist",
+        "wordCount": 136,
+        "charCount": 1043,
+        "sentenceCount": 10,
+        "paragraphCount": 4,
+        "avgSentenceLength": 13.6,
+        "readingTimeMinutes": 1
+      },
+      "intelligenceScore": {
+        "total": 58,
+        "readability": 9,
+        "structure": 15,
+        "density": 19,
+        "length": 15
+      },
+      "fingerprint": {
+        "complexity": 52,
+        "objectivity": 62,
+        "density": 71,
+        "structure": 84,
+        "actionability": 89,
+        "clarity": 91
+      }
+    },
+    {
+      "id": "doc-biotech-brief",
+      "title": "Clinical Trial Phase II Readiness Brief",
+      "filename": "BioNova_PhaseII_Readiness_Brief.docx",
+      "fileType": "docx",
+      "fileSize": 245800,
+      "createdAt": "2026-11-19T12:06:54.574Z",
+      "updatedAt": "2026-11-19T12:06:54.574Z",
+      "status": "ready",
+      "pipelineStage": 3,
+      "extractedText": "Clinical Trial Phase II Readiness & Regulatory Milestone Brief\n\nPrepared for the BioNova Therapeutics Steering Committee on October 18, 2026. Following positive Phase Ib safety signals across 48 enrolled patients in Boston and Zurich, the Phase II multi-center efficacy protocol (BNV-204) is cleared for Investigational New Drug amendment filing.\n\nFinancial allocation for Q4 clinical manufacturing totals $1,250,000, covering cold-chain logistics with Helvetia Biologics and biomarker assay validation. Primary risks flagged by Dr. Sofia Alvarez include a potential 3-week reagent lead-time bottleneck in Basel and pending IRB sign-off at two partner hospitals. Submission deadline to the FDA review portal is locked for November 28.",
+      "sections": [
+        {
+          "page": 1,
+          "text": "Clinical Trial Phase II Readiness & Regulatory Milestone Brief\n\nPrepared for the BioNova Therapeutics Steering Committee on October 18, 2026. Following positive Phase Ib safety signals across 48 enrolled patients in Boston and Zurich, the Phase II multi-center efficacy protocol (BNV-204) is cleared for Investigational New Drug amendment filing.\n\nFinancial allocation for Q4 clinical manufacturing totals $1,250,000, covering cold-chain logistics with Helvetia Biologics and biomarker assay validation. Primary risks flagged by Dr. Sofia Alvarez include a potential 3-week reagent lead-time bottleneck in Basel and pending IRB sign-off at two partner hospitals. Submission deadline to the FDA review portal is locked for November 28."
+        }
+      ],
+      "pageCount": 1,
+      "summary": {
+        "executive": "BioNova Therapeutics protocol BNV-204 is cleared for IND amendment filing by November 28 with $1,250,000 allocated for Q4 clinical manufacturing, subject to Basel reagent lead-time mitigation.",
+        "detailed": "Following positive Phase Ib safety signals in 48 patients across Boston and Zurich, Dr. Sofia Alvarez flagged two operational risks: a potential 3-week reagent bottleneck in Basel and pending IRB approvals at two partner hospitals.",
+        "keyPoints": [
+          "Phase Ib safety validated across 48 patients in Boston and Zurich.",
+          "$1,250,000 allocated for Q4 manufacturing and Helvetia Biologics cold-chain logistics.",
+          "Risks include a 3-week reagent delay in Basel and two pending IRB sign-offs.",
+          "FDA IND amendment submission deadline is November 28."
+        ],
+        "keyFindings": [
+          "Supply chain lead times in Basel require proactive buffer before November 28."
+        ]
+      },
+      "keywords": [
+        {
+          "term": "phase",
+          "count": 3,
+          "weight": 1
+        },
+        {
+          "term": "clinical",
+          "count": 2,
+          "weight": 0.67
+        },
+        {
+          "term": "trial",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "readiness",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "regulatory",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "milestone",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "brief",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "prepared",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "bionova",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "therapeutics",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "steering",
+          "count": 1,
+          "weight": 0.33
+        },
+        {
+          "term": "committee",
+          "count": 1,
+          "weight": 0.33
+        }
+      ],
+      "topics": [
+        "Clinical Trials",
+        "FDA Filing",
+        "Biotech Manufacturing",
+        "Risk Mitigation"
+      ],
+      "category": "Technical",
+      "categoryConfidence": 0.88,
+      "sentiment": {
+        "positive": 42,
+        "neutral": 40,
+        "negative": 18,
+        "overall": "Neutral"
+      },
+      "entities": {
+        "people": [
+          "Dr. Sofia Alvarez"
+        ],
+        "organizations": [
+          "BioNova Therapeutics",
+          "Helvetia Biologics",
+          "FDA"
+        ],
+        "locations": [
+          "Boston",
+          "Zurich",
+          "Basel"
+        ],
+        "dates": [
+          "October 18, 2026",
+          "November 28",
+          "Q4"
+        ],
+        "amounts": [
+          "$1,250,000",
+          "48 patients",
+          "3-week"
+        ]
+      },
+      "keyInfo": [
+        {
+          "label": "FDA Submission Deadline",
+          "value": "November 28",
+          "type": "deadline"
+        },
+        {
+          "label": "Q4 Manufacturing Budget",
+          "value": "$1,250,000",
+          "type": "amount"
+        },
+        {
+          "label": "Clinical Lead",
+          "value": "Dr. Sofia Alvarez",
+          "type": "person"
+        }
+      ],
+      "readability": {
+        "fleschEase": 31,
+        "gradeLabel": "Academic / Technical",
+        "wordCount": 104,
+        "charCount": 734,
+        "sentenceCount": 7,
+        "paragraphCount": 3,
+        "avgSentenceLength": 14.9,
+        "readingTimeMinutes": 1
+      },
+      "intelligenceScore": {
+        "total": 64,
+        "readability": 12,
+        "structure": 14,
+        "density": 23,
+        "length": 15
+      },
+      "fingerprint": {
+        "complexity": 71,
+        "objectivity": 86,
+        "density": 80,
+        "structure": 79,
+        "actionability": 84,
+        "clarity": 77
+      }
+    }
+  ],
+  "chatMessages": [],
+  "drafts": [
+    {
+      "id": "draft-welcome",
+      "title": "Unstructured Notes — Q4 Architecture & Research Ideas",
+      "content": "# Thoughts on Minimalist Writing & Document Flow\n\nWhen ideas are still messy, the worst thing an interface can do is surround you with dashboards, floating toolbars, and formatting chrome. Start with a blank quiet page. Let the sentences land first.\n\n## What needs clarity this week\n- Consolidate the Q3 FinOps egress findings before the November 15 autoscaler review\n- Cross-check the Meridian MSA data-retention clauses against our hybrid retrieval chunking spec\n- Draft a concise executive brief comparing latency vs. citation accuracy across our 1,400-report benchmark\n\nOnce this draft feels complete, send it straight to Documind AI with one click to extract keywords, readability, entities, and a structured summary.",
+      "fontMode": "serif",
+      "updatedAt": "2026-11-20T12:06:54.575Z"
+    }
+  ]
+}

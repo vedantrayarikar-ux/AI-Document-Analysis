@@ -1,0 +1,10 @@
+{
+  "name": "Documind AI — Intelligent Document Analyzer & Flow Studio",
+  "description": "Intelligent document intelligence workspace and minimalist distraction-free writing studio with real extraction, readability scoring, entity recognition, comparison, and grounded Q&A.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

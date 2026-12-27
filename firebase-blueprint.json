@@ -1,0 +1,182 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Corporate office user account and usage metrics",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "minLength": 3, "maxLength": 160 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "role": { "type": "string", "enum": ["user", "admin"] },
+        "status": { "type": "string", "enum": ["active", "suspended"] },
+        "storageBytesUsed": { "type": "integer" },
+        "documentCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "lastActiveAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "displayName", "role", "status", "storageBytesUsed", "documentCount", "createdAt", "lastActiveAt"]
+    },
+    "AdminMarker": {
+      "title": "AdminMarker",
+      "description": "Trusted administrator designation keyed by UID",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "minLength": 3, "maxLength": 160 },
+        "grantedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "grantedAt"]
+    },
+    "OfficeDocument": {
+      "title": "OfficeDocument",
+      "description": "Immutable original uploaded document metadata, extracted structure, and optional Excel sheets",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "fileName": { "type": "string", "minLength": 1, "maxLength": 240 },
+        "format": { "type": "string", "enum": ["pdf", "docx", "docm", "xlsx", "xlsm", "pptx", "pptm", "zip", "txt", "md", "png", "jpg", "jpeg", "webp", "draft"] },
+        "sizeBytes": { "type": "integer" },
+        "status": { "type": "string", "enum": ["queued", "extracting", "analyzing", "ready", "failed"] },
+        "extractionMethod": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "pageCount": { "type": "integer" },
+        "originalContent": { "type": "string", "maxLength": 350000 },
+        "sections": { "type": "array" },
+        "excelSheets": { "type": "array" },
+        "summaryExecutive": { "type": "string", "maxLength": 4000 },
+        "mistakeCount": { "type": "integer" },
+        "errorMessage": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "title", "fileName", "format", "sizeBytes", "status", "extractionMethod", "pageCount", "originalContent", "mistakeCount", "createdAt", "updatedAt"]
+    },
+    "DocumentMistake": {
+      "title": "DocumentMistake",
+      "description": "Sentence-level visual language mistake record",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "documentId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sentenceText": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "incorrectPhrase": { "type": "string", "minLength": 1, "maxLength": 400 },
+        "category": { "type": "string", "enum": ["Spelling", "Grammar", "Sentence Formation", "Punctuation", "Word Usage", "Repeated Words", "Missing Words", "Clarity", "Vocabulary", "Paragraph Structure", "Writing Quality"] },
+        "severity": { "type": "string", "enum": ["high", "medium", "low"] },
+        "explanation": { "type": "string", "minLength": 1, "maxLength": 1200 },
+        "suggestedCorrection": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "blockIndex": { "type": "integer" },
+        "sheetName": { "type": "string", "maxLength": 120 },
+        "cellRef": { "type": "string", "maxLength": 32 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "documentId", "sentenceText", "incorrectPhrase", "category", "severity", "explanation", "suggestedCorrection", "blockIndex", "createdAt"]
+    },
+    "DocumentImprovement": {
+      "title": "DocumentImprovement",
+      "description": "Mode-specific improvement plan, side-by-side diffs, and applied corrections",
+      "type": "object",
+      "properties": {
+        "mode": { "type": "string", "enum": ["basic", "professional", "advanced", "complete"] },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "documentId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "summary": { "type": "string", "maxLength": 3000 },
+        "improvedContent": { "type": "string", "maxLength": 350000 },
+        "appliedContent": { "type": "string", "maxLength": 350000 },
+        "changes": { "type": "array" },
+        "vocabularySuggestions": { "type": "array" },
+        "structuralNotes": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["mode", "userId", "documentId", "summary", "improvedContent", "appliedContent", "changes", "vocabularySuggestions", "structuralNotes", "updatedAt"]
+    },
+    "WritingDraft": {
+      "title": "WritingDraft",
+      "description": "Bonus Writing Studio distraction-free draft",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "maxLength": 200 },
+        "content": { "type": "string", "maxLength": 250000 },
+        "fontMode": { "type": "string", "enum": ["sans", "serif", "mono"] },
+        "linkedDocumentId": { "type": "string", "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "title", "content", "fontMode", "updatedAt"]
+    },
+    "CodeReview": {
+      "title": "CodeReview",
+      "description": "Bonus Code ZIP Analyzer audit report",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "archiveName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "archiveSize": { "type": "integer" },
+        "overallScore": { "type": "integer" },
+        "projectedScore": { "type": "integer" },
+        "breakdown": { "type": "object" },
+        "overview": { "type": "string", "maxLength": 4000 },
+        "issues": { "type": "array" },
+        "steps": { "type": "array" },
+        "files": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "archiveName", "archiveSize", "overallScore", "projectedScore", "breakdown", "overview", "issues", "steps", "files", "createdAt"]
+    },
+    "SystemLog": {
+      "title": "SystemLog",
+      "description": "Document processing, AI status, and error telemetry for Admin Dashboard",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userEmail": { "type": "string", "maxLength": 160 },
+        "documentId": { "type": "string", "maxLength": 128 },
+        "action": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "stage": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "status": { "type": "string", "enum": ["info", "success", "error"] },
+        "message": { "type": "string", "minLength": 1, "maxLength": 1200 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "userEmail", "action", "stage", "status", "message", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Per-user profile and storage metrics; owner or admin access only"
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminMarker" },
+      "description": "Verified administrator role marker"
+    },
+    "/documents/{docId}": {
+      "schema": { "$ref": "#/entities/OfficeDocument" },
+      "description": "Uploaded document metadata and immutable original extracted content"
+    },
+    "/documents/{docId}/mistakes/{mistakeId}": {
+      "schema": { "$ref": "#/entities/DocumentMistake" },
+      "description": "Sentence-level language mistake records linked to a parent document"
+    },
+    "/documents/{docId}/improvements/{modeId}": {
+      "schema": { "$ref": "#/entities/DocumentImprovement" },
+      "description": "Mode-specific improvement rewrites and human-in-the-loop edits"
+    },
+    "/drafts/{draftId}": {
+      "schema": { "$ref": "#/entities/WritingDraft" },
+      "description": "Bonus Writing Studio user drafts"
+    },
+    "/codeReviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/CodeReview" },
+      "description": "Bonus Code ZIP Analyzer user reports"
+    },
+    "/systemLogs/{logId}": {
+      "schema": { "$ref": "#/entities/SystemLog" },
+      "description": "Processing status and backend error logs monitored by admins"
+    }
+  }
+}
